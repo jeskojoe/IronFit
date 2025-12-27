@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IRONFORM Coaching | Build Strength & Burn Fat</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --accent:#22c55e;
+  --dark:#020617;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,sans-serif}
+
+body{
+  background:#020617;
+  color:var(--text);
+}
+
+section{padding:90px 6%}
+
+.btn{
+  background:var(--accent);
+  color:#022c22;
+  padding:16px 36px;
+  border-radius:12px;
+  font-weight:800;
+  border:none;
+  cursor:pointer;
+  text-decoration:none;
+  transition:.3s;
+}
+.btn:hover{
+  transform:translateY(-4px);
+  box-shadow:0 20px 40px rgba(34,197,94,.35);
+}
+
+header{
+  padding:25px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:1.9rem;
+  font-weight:900;
+  letter-spacing:1px;
+}
+.logo span{color:var(--accent)}
+
+.hero{
+  min-height:90vh;
+  display:flex;
+  align-items:center;
+  background:radial-gradient(circle at top,#022c22,#020617);
+}
+.hero h1{
+  font-size:3.6rem;
+  margin-bottom:20px;
+}
+.hero p{
+  max-width:520px;
+  color:var(--muted);
+  font-size:1.1rem;
+  margin-bottom:35px;
+}
+
+/* STATS */
+.stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:30px;
+}
+.stat{
+  background:#020617;
+  border:1px solid #1f2933;
+  padding:40px;
+  border-radius:22px;
+  text-align:center;
+}
+.stat h3{
+  color:var(--accent);
+  font-size:2.6rem;
+}
+
+/* PROGRAMS */
+.programs{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:40px;
+}
+.card{
+  background:#020617;
+  border:1px solid #1f2933;
+  padding:40px;
+  border-radius:24px;
+  transition:.3s;
+}
+.card:hover{
+  transform:translateY(-10px);
+  border-color:var(--accent);
+}
+
+/* PRICING */
+.pricing{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:40px;
+}
+.price-card{
+  background:#020617;
+  border:1px solid #1f2933;
+  padding:45px;
+  border-radius:26px;
+  text-align:center;
+  transition:.3s;
+}
+.price-card.popular{
+  border:2px solid var(--accent);
+  transform:scale(1.05);
+}
+.price-card h3{
+  font-size:1.6rem;
+  margin-bottom:10px;
+}
+.price{
+  font-size:3rem;
+  color:var(--accent);
+  margin:20px 0;
+}
+.price span{
+  font-size:1rem;
+  color:var(--muted);
+}
+.price-card ul{
+  list-style:none;
+  margin:30px 0;
+}
+.price-card ul li{
+  margin-bottom:12px;
+  color:var(--muted);
+}
+
+/* TESTIMONIAL */
+.testimonial{
+  max-width:700px;
+  margin:auto;
+  background:#020617;
+  border-left:5px solid var(--accent);
+  padding:40px;
+  border-radius:18px;
+}
+
+.booking-box{
+  max-width:700px;
+  margin:auto;
+  text-align:center;
+  background:#020617;
+  border:1px solid #1f2933;
+  padding:50px;
+  border-radius:24px;
+}
+
+footer{
+  padding:40px 6%;
+  text-align:center;
+  color:var(--muted);
+  border-top:1px solid #1f2933;
+}
+
+@media(max-width:768px){
+  .hero h1{font-size:2.4rem}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo"><span>IRON</span>FORM</div>
+  <button class="btn" onclick="payWithPaystack()">Pay & Book Call</button>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Build Strength.<br>Burn Fat.<br>Stay Consistent.</h1>
+    <p>
+      Premium online fitness coaching designed to help you get real results
+      without extreme dieting or confusion.
+    </p>
+    <button class="btn" onclick="payWithPaystack()">Pay & Book Strategy Call</button>
+  </div>
+</section>
+
+<section>
+  <div class="stats">
+    <div class="stat"><h3>1,200+</h3><p>Clients Transformed</p></div>
+    <div class="stat"><h3>98%</h3><p>Success Rate</p></div>
+    <div class="stat"><h3>10+</h3><p>Years Experience</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 style="text-align:center;font-size:2.6rem;margin-bottom:60px">
+    Coaching Programs
+  </h2>
+  <div class="programs">
+    <div class="card">
+      <h3>Online Coaching</h3>
+      <p>Personalized workouts, nutrition guidance & accountability.</p>
+    </div>
+    <div class="card">
+      <h3>Fat Loss System</h3>
+      <p>Sustainable fat loss without starvation or extreme cardio.</p>
+    </div>
+    <div class="card">
+      <h3>Muscle & Strength</h3>
+      <p>Structured training plans designed for real growth.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING SECTION -->
+<section>
+  <h2 style="text-align:center;font-size:2.6rem;margin-bottom:60px">
+    Coaching Pricing
+  </h2>
+
+  <div class="pricing">
+    <div class="price-card">
+      <h3>Starter</h3>
+      <div class="price">$99 <span>/ month</span></div>
+      <ul>
+        <li>Workout Plan</li>
+        <li>Nutrition Guidelines</li>
+        <li>Weekly Check-ins</li>
+      </ul>
+      <button class="btn" onclick="payWithPaystack()">Get Started</button>
+    </div>
+
+    <div class="price-card popular">
+      <h3>Transformation</h3>
+      <div class="price">$199 <span>/ month</span></div>
+      <ul>
+        <li>Custom Training Plan</li>
+        <li>Personalized Nutrition</li>
+        <li>Weekly Coaching Calls</li>
+        <li>WhatsApp Support</li>
+      </ul>
+      <button class="btn" onclick="payWithPaystack()">Most Popular</button>
+    </div>
+
+    <div class="price-card">
+      <h3>Elite</h3>
+      <div class="price">$399 <span>/ month</span></div>
+      <ul>
+        <li>1-on-1 Coaching</li>
+        <li>Fully Customized Program</li>
+        <li>Daily Support</li>
+        <li>Priority Scheduling</li>
+      </ul>
+      <button class="btn" onclick="payWithPaystack()">Apply Now</button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="testimonial">
+    <p>
+      “This coaching completely changed my body and mindset. Best investment
+      I’ve made in myself.”
+    </p>
+    <strong>— Daniel M.</strong>
+  </div>
+</section>
+
+<section id="booking">
+  <div class="booking-box">
+    <h2 style="font-size:2.4rem;margin-bottom:15px">
+      Book Your Strategy Call
+    </h2>
+    <p style="color:var(--muted);margin-bottom:30px">
+      Secure your spot and confirm your call via WhatsApp.
+    </p>
+    <button class="btn" onclick="payWithPaystack()">Pay & Continue</button>
+  </div>
+</section>
+
+<footer>
+  © 2025 IRONFORM Coaching. All Rights Reserved.
+</footer>
+
+<!-- PAYSTACK -->
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script>
+function payWithPaystack(){
+  var handler = PaystackPop.setup({
+    key: 'pk_test_YOUR_PUBLIC_KEY',
+    email: 'customer@email.com',
+    amount: 5000 * 100,
+    currency: 'USD',
+    ref: 'IRONFORM-' + Math.floor(Math.random() * 1000000000),
+    callback: function(){
+      window.location.href =
+      "https://wa.me/233XXXXXXXXX?text=Hello%20IRONFORM%20Coaching,%20I%20have%20paid%20and%20want%20to%20start.";
+    }
+  });
+  handler.openIframe();
+}
+</script>
+
+</body>
+</html>
